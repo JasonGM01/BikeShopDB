@@ -1,2 +1,4 @@
 *.class
 .github
+.vscode
+.env

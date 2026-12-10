@@ -1,4 +1,21 @@
-*.class
-.github
-.vscode
+# Environment vars and secrets
 .env
+.env.
+!.env.example
+
+# Java compile
+*.class
+bin/
+out/
+
+# vscode local configs
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
